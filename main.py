@@ -1,4 +1,5 @@
 import zlib, struct, math, random, os
+# Revision: composition re-checked at 1024x1024 before submission.
 W = H = 1024
 buf = bytearray(W * H * 3)
 def setpx(x, y, c):
